@@ -14,4 +14,19 @@ function reverseString(word) {
     console.log(result);
 }
 reverseString('Hello');
-reverseString(1234);
+// olleH;
+
+reverseString('1234');
+// 4321;
+
+/*
+function solve(str) {
+    let result = '';
+
+    for (let i = str.length - 1; i >= 0; i--) {
+        result += `${str[i]}`;
+    }
+
+    console.log(result);
+}
+*/
