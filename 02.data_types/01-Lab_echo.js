@@ -12,5 +12,25 @@ function echoType(parameter) {
     }
 }
 echoType('Hello, JavaScript!');
+// string
+// Hello, JavaScript!
+
 echoType(18);
+// number
+// 18
+
 echoType(null);
+// object
+// Parameter is not suitable for printing
+
+/*
+function solve(parameter) {
+    console.log(typeof(parameter));
+    
+    if (typeof(parameter) === 'string' || typeof(parameter) === 'number') {
+        console.log(parameter);
+    } else {
+        console.log('Parameter is not suitable for printing');
+    } 
+}
+*/
