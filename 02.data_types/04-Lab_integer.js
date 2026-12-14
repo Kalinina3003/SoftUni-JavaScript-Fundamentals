@@ -11,7 +11,10 @@ function integerAndFloat(firstNum, secondNum, thirdNum) {
     }
 }
 integerAndFloat(9, 100, 1.1);
+// 110.1 - Float;
+
 integerAndFloat(100, 200, 303);
+// 603 - Integer;
 
 /*
 function solve(num1, num2, num3) {
@@ -22,5 +25,13 @@ function solve(num1, num2, num3) {
     let output = isInteger ? sum + ' - Integer' : sum + ' - Float';
     
     console.log(output);
+}
+*/
+
+/*
+function solve(num1, num2, num3) {
+    let output = num1 + num2 + num3;
+
+    console.log(Number.isInteger(output) ? `${output} - Integer` : `${output} - Float`);
 }
 */
