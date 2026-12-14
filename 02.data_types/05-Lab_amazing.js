@@ -18,4 +18,22 @@ function amazingNumbers(num) {
     }
 }
 amazingNumbers(1233);
+// 1233 Amazing? True;
+
 amazingNumbers(999);
+// 999 Amazing? False;
+
+/*
+function solve(num) {
+    let sum = 0;
+    let numStr = String(num);
+
+    for (let digit of numStr) {
+        sum += Number(digit);
+    }
+
+    console.log(String(sum).includes('9')
+        ? `${num} Amazing? True`
+        : `${num} Amazing? False`);
+}
+*/
