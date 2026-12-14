@@ -11,4 +11,15 @@ function rightPlace(string, char, checkWord) {
     }
 }
 rightPlace('Str_ng', 'I', 'Strong');
+// Not Matched;
+
 rightPlace('Str_ng', 'i', 'String');
+// Matched;
+
+/*
+function solve(firstStr, char, secondStr) {
+    let changedFirstStr = firstStr.replace('_', char);
+
+    console.log(changedFirstStr === secondStr ? 'Matched' : 'Not Matched');
+}
+*/
