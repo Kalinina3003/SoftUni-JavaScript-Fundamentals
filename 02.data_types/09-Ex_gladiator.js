@@ -29,7 +29,10 @@ function gladiatorExpenes(lostFights, helmetPrice, swordPrice, shieldPrice, armo
     console.log(`Gladiator expenses: ${expenses.toFixed(2)} aureus`);
 }
 gladiatorExpenes(7, 2, 3, 4, 5);
+// Gladiator expenses: 16.00 aureus;
+
 gladiatorExpenes(23, 12.50, 21.50, 40, 200);
+// Gladiator expenses: 608.00 aureus;
 
 /*
 function gladiatorExpenses(lostFightsCount, helmetPrice, swordPrice, shieldPrice, armorPrice) {
@@ -61,5 +64,31 @@ function gladiatorExpenses(lostFightsCount, helmetPrice, swordPrice, shieldPrice
     }
 
     console.log(`Gladiator expenses: ${totalAureus.toFixed(2)} aureus`);
+}
+*/
+
+/*
+function solve(lostFights, helmetPrice, swordPrice, shieldPrice, armorPrice) {
+    let totalPrice = 0;
+    let countShield = 0;
+
+    while (lostFights > 0) {
+        if (lostFights % 2 === 0 && lostFights % 3 === 0) {
+            totalPrice += helmetPrice + swordPrice + shieldPrice;
+            countShield++;
+
+            if (countShield % 2 === 0) {
+                totalPrice += armorPrice;
+            }
+        } else if (lostFights % 2 === 0) {
+            totalPrice += helmetPrice;
+        } else if (lostFights % 3 === 0) {
+            totalPrice += swordPrice;
+        }
+
+        lostFights--;
+    }
+
+    console.log(`Gladiator expenses: ${totalPrice.toFixed(2)} aureus`);
 }
 */
